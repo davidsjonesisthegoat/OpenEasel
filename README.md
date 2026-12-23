@@ -36,7 +36,7 @@ Requirements:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/OpenEasel.git
+git clone https://github.com/davidsjonesisthegoat/OpenEasel.git
 cd OpenEasel
 ```
 
