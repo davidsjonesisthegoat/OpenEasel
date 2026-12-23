@@ -1,4 +1,7 @@
 An opensource image editor made by AI
+if anything glitches BLAME CLAUDE!! i did no code in this.
+it is fully vibecoded.
+the file is so big because electron contains an entire copy of chromium
 # OpenEasel
 
 **An open-source graphics and design editor.**
